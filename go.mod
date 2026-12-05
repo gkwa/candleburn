@@ -5,7 +5,7 @@ go 1.24
 toolchain go1.27.4
 
 require (
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.352.0
 	github.com/taylormonacelli/goldbug v0.0.6
 	gopkg.in/yaml.v3 v3.0.1
